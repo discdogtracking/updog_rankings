@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T13:39:43.280Z",
+  "lastUpdated": "2026-12-15T17:39:41.757Z",
   "data": {
     "level1": {
       "boom_level_one_average": [
@@ -17002,13 +17002,6 @@
         },
         {
           "rank": 22,
-          "teamid": "T31870249",
-          "teamname": "Eminent Domain",
-          "avgscore": 32,
-          "rounds": 3
-        },
-        {
-          "rank": 22,
           "teamid": "T16304219",
           "teamname": "Tyler and Excalibur",
           "avgscore": 32,
@@ -17020,6 +17013,13 @@
           "teamname": "Grimm and Dim",
           "avgscore": 32,
           "rounds": 1
+        },
+        {
+          "rank": 22,
+          "teamid": "T31870249",
+          "teamname": "Eminent Domain",
+          "avgscore": 32,
+          "rounds": 3
         },
         {
           "rank": 25,
@@ -17093,80 +17093,10 @@
         },
         {
           "rank": 35,
-          "teamid": "T18697212",
-          "teamname": "Holy Mackerel",
+          "teamid": "T20472221",
+          "teamname": "Andrew and Elphie",
           "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T13661209",
-          "teamname": "Jordan Thompson and Newt",
-          "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T38984258",
-          "teamname": "Shooting stars break the mold",
-          "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T4393179",
-          "teamname": "Team Crash (OG)",
-          "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T36804251",
-          "teamname": "Team Baby Black Dog 2 Electric Boogaloo",
-          "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T11815191",
-          "teamname": "Gary Duke and Porsche",
-          "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T33016245",
-          "teamname": "The Flying Dutchman",
-          "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T13385208",
-          "teamname": "Derek Martin and Bravo",
-          "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T3593162",
-          "teamname": "Sorcerer's Apprentice",
-          "avgscore": 30,
-          "rounds": 2
-        },
-        {
-          "rank": 35,
-          "teamid": "T21697224",
-          "teamname": "Cream Filled!",
-          "avgscore": 30,
-          "rounds": 1
-        },
-        {
-          "rank": 35,
-          "teamid": "T27008235",
-          "teamname": "Megan Taris and Raya",
-          "avgscore": 30,
-          "rounds": 1
+          "rounds": 5
         },
         {
           "rank": 35,
@@ -17177,8 +17107,8 @@
         },
         {
           "rank": 35,
-          "teamid": "T11396193",
-          "teamname": "The Super Haze",
+          "teamid": "T36804251",
+          "teamname": "Team Baby Black Dog 2 Electric Boogaloo",
           "avgscore": 30,
           "rounds": 1
         },
@@ -17198,10 +17128,80 @@
         },
         {
           "rank": 35,
-          "teamid": "T20472221",
-          "teamname": "Andrew and Elphie",
+          "teamid": "T13661209",
+          "teamname": "Jordan Thompson and Newt",
           "avgscore": 30,
-          "rounds": 5
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T21697224",
+          "teamname": "Cream Filled!",
+          "avgscore": 30,
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T13385208",
+          "teamname": "Derek Martin and Bravo",
+          "avgscore": 30,
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T3593162",
+          "teamname": "Sorcerer's Apprentice",
+          "avgscore": 30,
+          "rounds": 2
+        },
+        {
+          "rank": 35,
+          "teamid": "T4393179",
+          "teamname": "Team Crash (OG)",
+          "avgscore": 30,
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T38984258",
+          "teamname": "Shooting stars break the mold",
+          "avgscore": 30,
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T33016245",
+          "teamname": "The Flying Dutchman",
+          "avgscore": 30,
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T11396193",
+          "teamname": "The Super Haze",
+          "avgscore": 30,
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T11815191",
+          "teamname": "Gary Duke and Porsche",
+          "avgscore": 30,
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T27008235",
+          "teamname": "Megan Taris and Raya",
+          "avgscore": 30,
+          "rounds": 1
+        },
+        {
+          "rank": 35,
+          "teamid": "T18697212",
+          "teamname": "Holy Mackerel",
+          "avgscore": 30,
+          "rounds": 1
         },
         {
           "rank": 51,
@@ -17212,31 +17212,17 @@
         },
         {
           "rank": 52,
-          "teamid": "T26592234",
-          "teamname": "Jordan Thompson and Éile",
-          "avgscore": 29.6667,
-          "rounds": 3
-        },
-        {
-          "rank": 52,
           "teamid": "T30542238",
           "teamname": "Avian Aerialist🪽",
           "avgscore": 29.6667,
           "rounds": 3
         },
         {
-          "rank": 54,
-          "teamid": "T18026215",
-          "teamname": "C-Squared",
-          "avgscore": 29.5,
-          "rounds": 2
-        },
-        {
-          "rank": 54,
-          "teamid": "T35247241",
-          "teamname": "⬆️⬆️⬇️⬇️⬅️➡️⬅️➡️🅱️🅰️START",
-          "avgscore": 29.5,
-          "rounds": 2
+          "rank": 52,
+          "teamid": "T26592234",
+          "teamname": "Jordan Thompson and Éile",
+          "avgscore": 29.6667,
+          "rounds": 3
         },
         {
           "rank": 54,
@@ -17249,6 +17235,20 @@
           "rank": 54,
           "teamid": "T10357196",
           "teamname": "Hope and Monet",
+          "avgscore": 29.5,
+          "rounds": 2
+        },
+        {
+          "rank": 54,
+          "teamid": "T35247241",
+          "teamname": "⬆️⬆️⬇️⬇️⬅️➡️⬅️➡️🅱️🅰️START",
+          "avgscore": 29.5,
+          "rounds": 2
+        },
+        {
+          "rank": 54,
+          "teamid": "T18026215",
+          "teamname": "C-Squared",
           "avgscore": 29.5,
           "rounds": 2
         },
@@ -17268,15 +17268,15 @@
         },
         {
           "rank": 60,
-          "teamid": "T3379168",
-          "teamname": "Tony Kelso and Hardy",
+          "teamid": "T6646170",
+          "teamname": "Blake and Dancy Paws",
           "avgscore": 29.2,
           "rounds": 5
         },
         {
           "rank": 60,
-          "teamid": "T6646170",
-          "teamname": "Blake and Dancy Paws",
+          "teamid": "T3379168",
+          "teamname": "Tony Kelso and Hardy",
           "avgscore": 29.2,
           "rounds": 5
         },
@@ -17289,20 +17289,6 @@
         },
         {
           "rank": 63,
-          "teamid": "T36528254",
-          "teamname": "Amanda and Lox",
-          "avgscore": 29,
-          "rounds": 1
-        },
-        {
-          "rank": 63,
-          "teamid": "T25359230",
-          "teamname": "#RaptorSquad",
-          "avgscore": 29,
-          "rounds": 1
-        },
-        {
-          "rank": 63,
           "teamid": "T33715245",
           "teamname": "Drama and Hunter",
           "avgscore": 29,
@@ -17310,17 +17296,10 @@
         },
         {
           "rank": 63,
-          "teamid": "T13353209",
-          "teamname": "Blake and Surfy Turfy",
+          "teamid": "T18545217",
+          "teamname": "Sara Scott and Poptart",
           "avgscore": 29,
-          "rounds": 5
-        },
-        {
-          "rank": 63,
-          "teamid": "T23811225",
-          "teamname": "Team Beanie Weenie",
-          "avgscore": 29,
-          "rounds": 1
+          "rounds": 3
         },
         {
           "rank": 63,
@@ -17338,10 +17317,31 @@
         },
         {
           "rank": 63,
-          "teamid": "T18545217",
-          "teamname": "Sara Scott and Poptart",
+          "teamid": "T13353209",
+          "teamname": "Blake and Surfy Turfy",
           "avgscore": 29,
-          "rounds": 3
+          "rounds": 5
+        },
+        {
+          "rank": 63,
+          "teamid": "T23811225",
+          "teamname": "Team Beanie Weenie",
+          "avgscore": 29,
+          "rounds": 1
+        },
+        {
+          "rank": 63,
+          "teamid": "T25359230",
+          "teamname": "#RaptorSquad",
+          "avgscore": 29,
+          "rounds": 1
+        },
+        {
+          "rank": 63,
+          "teamid": "T36528254",
+          "teamname": "Amanda and Lox",
+          "avgscore": 29,
+          "rounds": 1
         },
         {
           "rank": 71,
@@ -17359,24 +17359,17 @@
         },
         {
           "rank": 73,
-          "teamid": "T26889234",
-          "teamname": "Everything in Excess",
-          "avgscore": 28.6667,
-          "rounds": 3
-        },
-        {
-          "rank": 73,
           "teamid": "T27891237",
           "teamname": "Cube as a Button",
           "avgscore": 28.6667,
           "rounds": 12
         },
         {
-          "rank": 75,
-          "teamid": "T28780235",
-          "teamname": "Fast, Loud, Zero Regrets",
-          "avgscore": 28.5,
-          "rounds": 2
+          "rank": 73,
+          "teamid": "T26889234",
+          "teamname": "Everything in Excess",
+          "avgscore": 28.6667,
+          "rounds": 3
         },
         {
           "rank": 75,
@@ -17387,15 +17380,22 @@
         },
         {
           "rank": 75,
-          "teamid": "T16372218",
-          "teamname": "A Mid-Summer Nights Team",
+          "teamid": "T12088194",
+          "teamname": "#LifeWithRivet",
           "avgscore": 28.5,
           "rounds": 2
         },
         {
           "rank": 75,
-          "teamid": "T12088194",
-          "teamname": "#LifeWithRivet",
+          "teamid": "T28780235",
+          "teamname": "Fast, Loud, Zero Regrets",
+          "avgscore": 28.5,
+          "rounds": 2
+        },
+        {
+          "rank": 75,
+          "teamid": "T16372218",
+          "teamname": "A Mid-Summer Nights Team",
           "avgscore": 28.5,
           "rounds": 2
         },
@@ -17429,15 +17429,8 @@
         },
         {
           "rank": 82,
-          "teamid": "T35419255",
-          "teamname": "Running Red Hot",
-          "avgscore": 28,
-          "rounds": 1
-        },
-        {
-          "rank": 82,
-          "teamid": "T7359180",
-          "teamname": "Shawna Kondratuk and Pepper",
+          "teamid": "T31596241",
+          "teamname": "Tyler and Encore",
           "avgscore": 28,
           "rounds": 1
         },
@@ -17457,15 +17450,8 @@
         },
         {
           "rank": 82,
-          "teamid": "T31596241",
-          "teamname": "Tyler and Encore",
-          "avgscore": 28,
-          "rounds": 1
-        },
-        {
-          "rank": 82,
-          "teamid": "T208159",
-          "teamname": "Paizley",
+          "teamid": "T7359180",
+          "teamname": "Shawna Kondratuk and Pepper",
           "avgscore": 28,
           "rounds": 1
         },
@@ -17478,6 +17464,20 @@
         },
         {
           "rank": 82,
+          "teamid": "T9607196",
+          "teamname": "The Legend of Billie Jean 🇺🇸",
+          "avgscore": 28,
+          "rounds": 2
+        },
+        {
+          "rank": 82,
+          "teamid": "T35419255",
+          "teamname": "Running Red Hot",
+          "avgscore": 28,
+          "rounds": 1
+        },
+        {
+          "rank": 82,
           "teamid": "T10068194",
           "teamname": "Jeffrey Johnson and Brick Whitney Johnson",
           "avgscore": 28,
@@ -17485,10 +17485,10 @@
         },
         {
           "rank": 82,
-          "teamid": "T9607196",
-          "teamname": "The Legend of Billie Jean 🇺🇸",
+          "teamid": "T208159",
+          "teamname": "Paizley",
           "avgscore": 28,
-          "rounds": 2
+          "rounds": 1
         },
         {
           "rank": 92,
@@ -17534,17 +17534,17 @@
         },
         {
           "rank": 98,
-          "teamid": "T8447183",
-          "teamname": "Bill Pinder and Brechin",
-          "avgscore": 27.5,
-          "rounds": 2
-        },
-        {
-          "rank": 98,
           "teamid": "T27675238",
           "teamname": "Chemical Solution",
           "avgscore": 27.5,
           "rounds": 4
+        },
+        {
+          "rank": 98,
+          "teamid": "T8447183",
+          "teamname": "Bill Pinder and Brechin",
+          "avgscore": 27.5,
+          "rounds": 2
         },
         {
           "rank": 98,
@@ -17760,17 +17760,17 @@
         },
         {
           "rank": 30,
-          "teamid": "T10174190",
-          "teamname": "Patrick and Kalina",
-          "avgscore": 553,
-          "rounds": 23
-        },
-        {
-          "rank": 30,
           "teamid": "T344150",
           "teamname": "Don't Blink",
           "avgscore": 553,
           "rounds": 38
+        },
+        {
+          "rank": 30,
+          "teamid": "T10174190",
+          "teamname": "Patrick and Kalina",
+          "avgscore": 553,
+          "rounds": 23
         },
         {
           "rank": 32,
@@ -17991,17 +17991,17 @@
         },
         {
           "rank": 63,
-          "teamid": "T18790219",
-          "teamname": "Paige Hollinger and FIFA",
-          "avgscore": 364,
-          "rounds": 15
-        },
-        {
-          "rank": 63,
           "teamid": "T3771165",
           "teamname": "Margaret & Draven",
           "avgscore": 364,
           "rounds": 21
+        },
+        {
+          "rank": 63,
+          "teamid": "T18790219",
+          "teamname": "Paige Hollinger and FIFA",
+          "avgscore": 364,
+          "rounds": 15
         },
         {
           "rank": 65,
@@ -18068,17 +18068,17 @@
         },
         {
           "rank": 74,
-          "teamid": "T12410193",
-          "teamname": "Unexpected Rebounds",
-          "avgscore": 319,
-          "rounds": 13
-        },
-        {
-          "rank": 74,
           "teamid": "T7406189",
           "teamname": "Fast and Feral",
           "avgscore": 319,
           "rounds": 15
+        },
+        {
+          "rank": 74,
+          "teamid": "T12410193",
+          "teamname": "Unexpected Rebounds",
+          "avgscore": 319,
+          "rounds": 13
         },
         {
           "rank": 76,
@@ -18131,17 +18131,17 @@
         },
         {
           "rank": 82,
-          "teamid": "T2525167",
-          "teamname": "I've got Dibs",
-          "avgscore": 295,
-          "rounds": 11
-        },
-        {
-          "rank": 82,
           "teamid": "T22726224",
           "teamname": "Nick Theriault and Mavournee",
           "avgscore": 295,
           "rounds": 16
+        },
+        {
+          "rank": 82,
+          "teamid": "T2525167",
+          "teamname": "I've got Dibs",
+          "avgscore": 295,
+          "rounds": 11
         },
         {
           "rank": 85,
@@ -23094,12 +23094,12 @@
           "rounds": 1
         },
         {
-          "teamname": "Princess Korn Kob",
+          "teamname": "Brian Baldwin and BrodieX",
           "avgscore": 70,
           "rounds": 1
         },
         {
-          "teamname": "Brian Baldwin and BrodieX",
+          "teamname": "Princess Korn Kob",
           "avgscore": 70,
           "rounds": 1
         },
@@ -23114,19 +23114,14 @@
           "rounds": 2
         },
         {
-          "teamname": "Łukasz Łuszczyński and SzczupakX",
-          "avgscore": 65,
-          "rounds": 2
-        },
-        {
           "teamname": "KAŚKA KRZEWINA and GiraX",
           "avgscore": 65,
           "rounds": 1
         },
         {
-          "teamname": "Joanna Korbal and LolX",
+          "teamname": "Łukasz Łuszczyński and SzczupakX",
           "avgscore": 65,
-          "rounds": 1
+          "rounds": 2
         },
         {
           "teamname": "Joanna Korbal-Zenft and ScalaX",
@@ -23135,6 +23130,11 @@
         },
         {
           "teamname": "Jack Fahle and Phame",
+          "avgscore": 65,
+          "rounds": 1
+        },
+        {
+          "teamname": "Joanna Korbal and LolX",
           "avgscore": 65,
           "rounds": 1
         },
@@ -23169,12 +23169,12 @@
           "rounds": 3
         },
         {
-          "teamname": "Lily Martinez and FieraX",
+          "teamname": "Sam and Fizz",
           "avgscore": 61,
           "rounds": 1
         },
         {
-          "teamname": "Sam and Fizz",
+          "teamname": "Lily Martinez and FieraX",
           "avgscore": 61,
           "rounds": 1
         },
@@ -23194,11 +23194,6 @@
           "rounds": 2
         },
         {
-          "teamname": "Żaklina Michalczuk and FujiX",
-          "avgscore": 60,
-          "rounds": 1
-        },
-        {
           "teamname": "Apryl Lea and ObiX",
           "avgscore": 60,
           "rounds": 1
@@ -23209,17 +23204,22 @@
           "rounds": 2
         },
         {
+          "teamname": "Molly Betz and OsloX",
+          "avgscore": 60,
+          "rounds": 1
+        },
+        {
           "teamname": "Alan Christensen and Rico",
           "avgscore": 60,
           "rounds": 2
         },
         {
-          "teamname": "Paula Osborne and Spree",
+          "teamname": "Żaklina Michalczuk and FujiX",
           "avgscore": 60,
           "rounds": 1
         },
         {
-          "teamname": "Molly Betz and OsloX",
+          "teamname": "Paula Osborne and Spree",
           "avgscore": 60,
           "rounds": 1
         },
@@ -23239,14 +23239,14 @@
           "rounds": 8
         },
         {
-          "teamname": "Fast as F boy",
-          "avgscore": 58,
-          "rounds": 2
-        },
-        {
           "teamname": "Geneviève Carrière and Frimas",
           "avgscore": 58,
           "rounds": 1
+        },
+        {
+          "teamname": "Fast as F boy",
+          "avgscore": 58,
+          "rounds": 2
         },
         {
           "teamname": "Jason and Vintage",
@@ -23254,24 +23254,24 @@
           "rounds": 2
         },
         {
-          "teamname": "EWA KIRYK and EterX",
-          "avgscore": 57,
-          "rounds": 3
-        },
-        {
           "teamname": "🥃 Whiskey Disc 🥃",
           "avgscore": 57,
           "rounds": 1
         },
         {
-          "teamname": "Jason Rigler and Ever",
-          "avgscore": 56,
+          "teamname": "EWA KIRYK and EterX",
+          "avgscore": 57,
           "rounds": 3
         },
         {
           "teamname": "John Mccurry and The Duke",
           "avgscore": 56,
           "rounds": 1
+        },
+        {
+          "teamname": "Jason Rigler and Ever",
+          "avgscore": 56,
+          "rounds": 3
         },
         {
           "teamname": "Abby Cline and BulletX",
@@ -23294,82 +23294,12 @@
           "rounds": 5
         },
         {
-          "teamname": "Taco Bella",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "InFinnite Banana for Scale",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Dave Castle and Rieger (i.e. Team J. Rieger)",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Lucky's the Star",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Agata Popanda PK and ResiaX",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "John Mccurry and DUCHESS MITHRAL KITIARA",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Anna Radomska and RuraX",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
           "teamname": "Sue Joy and TrafficX",
           "avgscore": 55,
           "rounds": 1
         },
         {
-          "teamname": "Jacob Gadasi and DustyX",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Matt Bilderback and Sunny",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Chuck Middleton and ChicaX",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Agnieszka Losak and LukrecjaX",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Gordon Cheung and CrushX",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "404 Frisbee Not Found",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Jason Rigler and The Kai Bear",
-          "avgscore": 55,
-          "rounds": 1
-        },
-        {
-          "teamname": "Chuck Middleton and The CaptainX",
+          "teamname": "Taco Bella",
           "avgscore": 55,
           "rounds": 1
         },
@@ -23379,7 +23309,77 @@
           "rounds": 1
         },
         {
+          "teamname": "Lucky's the Star",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Matt Bilderback and Sunny",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Dave Castle and Rieger (i.e. Team J. Rieger)",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Agata Popanda PK and ResiaX",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Chuck Middleton and ChicaX",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Anna Radomska and RuraX",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Gordon Cheung and CrushX",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Jason Rigler and The Kai Bear",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "InFinnite Banana for Scale",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "John Mccurry and DUCHESS MITHRAL KITIARA",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Jacob Gadasi and DustyX",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
           "teamname": "Anna Radomska and RuX",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Agnieszka Losak and LukrecjaX",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "404 Frisbee Not Found",
+          "avgscore": 55,
+          "rounds": 1
+        },
+        {
+          "teamname": "Chuck Middleton and The CaptainX",
           "avgscore": 55,
           "rounds": 1
         },
@@ -23394,7 +23394,7 @@
           "rounds": 4
         },
         {
-          "teamname": "Lil' Nyx and Big Discs",
+          "teamname": "Whole Lotta Lollipop",
           "avgscore": 54,
           "rounds": 2
         },
@@ -23404,7 +23404,7 @@
           "rounds": 2
         },
         {
-          "teamname": "Whole Lotta Lollipop",
+          "teamname": "Lil' Nyx and Big Discs",
           "avgscore": 54,
           "rounds": 2
         },
@@ -23429,22 +23429,22 @@
           "rounds": 15
         },
         {
-          "teamname": "Molly Opie and Florence",
-          "avgscore": 53,
-          "rounds": 1
-        },
-        {
           "teamname": "Floppy Muppet Fliers",
           "avgscore": 53,
           "rounds": 1
         },
         {
-          "teamname": "Basia Betlej and TofuX",
+          "teamname": "Molly Opie and Florence",
           "avgscore": 53,
           "rounds": 1
         },
         {
           "teamname": "Magdalena Wieruszewska and BlazeX",
+          "avgscore": 53,
+          "rounds": 1
+        },
+        {
+          "teamname": "Basia Betlej and TofuX",
           "avgscore": 53,
           "rounds": 1
         },
@@ -23529,12 +23529,12 @@
           "rounds": 1
         },
         {
-          "teamname": "Julia Lemke and HevciaX",
+          "teamname": "Fireball Drama",
           "avgscore": 51,
           "rounds": 1
         },
         {
-          "teamname": "Spirit Who Could Not Be Broken",
+          "teamname": "Under The Sea",
           "avgscore": 51,
           "rounds": 1
         },
@@ -23544,22 +23544,22 @@
           "rounds": 1
         },
         {
-          "teamname": "Chris Collier and AladdinX",
-          "avgscore": 51,
-          "rounds": 1
-        },
-        {
           "teamname": "Drama and Hunter",
           "avgscore": 51,
           "rounds": 3
         },
         {
-          "teamname": "Fireball Drama",
+          "teamname": "Spirit Who Could Not Be Broken",
           "avgscore": 51,
           "rounds": 1
         },
         {
-          "teamname": "Under The Sea",
+          "teamname": "Julia Lemke and HevciaX",
+          "avgscore": 51,
+          "rounds": 1
+        },
+        {
+          "teamname": "Chris Collier and AladdinX",
           "avgscore": 51,
           "rounds": 1
         },
@@ -23796,14 +23796,14 @@
           "rounds": 31
         },
         {
-          "teamname": "Nicky Monson and Jasper",
-          "avgscore": 944,
-          "rounds": 28
-        },
-        {
           "teamname": "Stefanie Theis and Rikki Tikki Tavi",
           "avgscore": 944,
           "rounds": 27
+        },
+        {
+          "teamname": "Nicky Monson and Jasper",
+          "avgscore": 944,
+          "rounds": 28
         },
         {
           "teamname": "Team Brown Dog",
